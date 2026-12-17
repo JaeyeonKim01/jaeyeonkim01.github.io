@@ -155,7 +155,10 @@ function renderPage() {
     if (item.dataset.route === route) item.setAttribute('aria-current','page');
     else item.removeAttribute('aria-current');
   });
-  if (route === 'research') updatePapers();
+  if (route === 'research') {
+    document.querySelector('#paper-search').value = params.get('q') || '';
+    updatePapers();
+  }
   const sectionId = route === 'cv' ? path.split('/')[2] : route === 'blog' ? path.split('/')[3] : null;
   if (sectionId) {
     const target = document.getElementById(sectionId);
