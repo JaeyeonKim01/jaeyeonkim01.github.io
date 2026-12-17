@@ -74,7 +74,7 @@ try {
   checks.push('The ICLR 2027 news link shows all five accepted papers');
 
   await page.locator('#main-nav a[data-route="research"]').click();
-  await page.locator('main[data-page="research"]').waitFor();
+  await page.locator('#paper-search:placeholder-shown').waitFor();
   assert.equal(await page.locator('.paper-row').count(),18);
   const papers = await page.evaluate(() => window.SITE_DATA.papers);
   assert.equal(new Set(papers.map(paper => paper.id)).size, papers.length);
