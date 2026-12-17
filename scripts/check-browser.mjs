@@ -29,7 +29,7 @@ try {
   assert.equal(await page.locator('[data-paper-id="park2026overthinking"] .paper-visual').getAttribute('href'),'https://arxiv.org/abs/2610.20331');
   checks.push('Desktop publications have two columns; priming teaser links to arXiv');
   assert.equal(await page.locator('.paper-row').count(),6);
-  assert.equal(await page.locator('.news-list li').count(),6);
+  assert.equal(await page.locator('.news-list li').count(),7);
   assert(await page.locator('.portrait').evaluate(image => image.complete && image.naturalWidth > 0));
   const sections = page.locator('.research-section, .updates, .background-section');
   const boxes = await sections.evaluateAll(items => items.map(item => ({top:item.getBoundingClientRect().top,bottom:item.getBoundingClientRect().bottom})));
@@ -59,14 +59,26 @@ try {
   checks.push('One-Step Generation has the supplied authors, Code and arXiv links');
   await noOverflow('Desktop home');
   await screenshot('home-desktop');
-  checks.push('Home: profile, six selected publications, six news items, portrait');
+  checks.push('Home: profile, six selected publications, seven news items, portrait');
+
+  await page.getByRole('link', {name:'Five papers'}).click();
+  await page.locator('#paper-search').waitFor();
+  assert.deepEqual(await page.locator('.paper-row .venue').allTextContents(), Array(5).fill('ICLR 2027'));
+  assert.deepEqual(await page.locator('.paper-row h3 a').evaluateAll(links => links.map(a => a.href).sort()), [
+    'https://arxiv.org/abs/2607.26504',
+    'https://arxiv.org/abs/2609.38806',
+    'https://arxiv.org/abs/2610.05518',
+    'https://arxiv.org/abs/2610.20331',
+    'https://openreview.net/forum?id=LStDlmBX70'
+  ]);
+  checks.push('The ICLR 2027 news link shows all five accepted papers');
 
   await page.locator('#main-nav a[data-route="research"]').click();
   await page.locator('main[data-page="research"]').waitFor();
   assert.equal(await page.locator('.paper-row').count(),18);
   const papers = await page.evaluate(() => window.SITE_DATA.papers);
   assert.equal(new Set(papers.map(paper => paper.id)).size, papers.length);
-  for (const suffix of ['2610.05518', '2609.38806', '2608.06628', '2607.26504', '58ab04c0f94a2d3e4458f25e4810993bc5fc187d.pdf']) {
+  for (const suffix of ['2610.05518', '2609.38806', '2608.06628', '2607.26504', 'LStDlmBX70']) {
     assert.equal(papers.filter(paper => paper.paper.endsWith(suffix)).length, 1);
   }
   await page.locator('#paper-search').fill('Fréchet');
@@ -94,6 +106,15 @@ try {
   for (const route of secondaryRoutes) {
     await page.goto(`${base}/#/${route}`,{waitUntil:'networkidle'});
     assert.equal(await page.locator('main').getAttribute('data-page'),route);
+    if (route === 'collaboration') {
+      const lists = page.locator('.collaboration-content ul');
+      assert.equal(await lists.first().getByText('Kwonhee Moon and Kenneth Pan').count(), 1);
+      assert.equal(await lists.first().getByText('Yuyuan Chen').count(), 0);
+      const chen = lists.last().locator('li').filter({hasText:'Yuyuan Chen'});
+      assert.deepEqual(await chen.locator('.collaborator-papers a').evaluateAll(links => links.map(a => a.href)),
+        ['https://arxiv.org/abs/2604.18739', 'https://arxiv.org/abs/2607.26504']);
+      assert.match(await page.locator('.collaboration-content').innerText(), /for the foreseeable future/);
+    }
     await noOverflow(`Desktop ${route}`);
     await screenshot(`${route}-desktop`);
   }

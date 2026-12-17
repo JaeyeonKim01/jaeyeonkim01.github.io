@@ -21,13 +21,13 @@ window.SITE_DATA = {
         "Bohyung Han"
       ],
       "author": "Woobin Park* and Jaeyeon Kim* and Yilun Du and Sitan Chen and Bohyung Han",
-      "year": 2026,
+      "year": 2027,
       "paper": "https://arxiv.org/abs/2610.20331",
       "code": "https://github.com/JaeyeonKim01/priming",
       "selected": true,
       "topic": "Generative modeling",
-      "journal": "",
-      "venueShort": "",
+      "journal": "International Conference on Learning Representations (ICLR)",
+      "venueShort": "ICLR",
       "award": "",
       "preview": "assets/papers/priming_teaser.gif"
     },
@@ -41,9 +41,9 @@ window.SITE_DATA = {
       "author": "Yunghee Lee and Jaeyeon Kim",
       "paper": "https://arxiv.org/abs/2610.05518",
       "topic": "Generative modeling",
-      "journal": "preprint",
-      "venueShort": "Preprint",
-      "year": 2026,
+      "journal": "International Conference on Learning Representations (ICLR)",
+      "venueShort": "ICLR",
+      "year": 2027,
       "selected": false,
       "award": ""
     },
@@ -64,9 +64,50 @@ window.SITE_DATA = {
       "author": "Woosang Jeon* and Jaeyeon Kim* and Sham Kakade and Yilun Du and Amrit Singh Bedi and Arun Kumar Chithanar and Chul Lee and Taehyeong Kim and Sitan Chen",
       "paper": "https://arxiv.org/abs/2609.38806",
       "topic": "Discrete diffusion",
-      "journal": "preprint",
-      "venueShort": "Preprint",
-      "year": 2026,
+      "journal": "International Conference on Learning Representations (ICLR)",
+      "venueShort": "ICLR",
+      "year": 2027,
+      "selected": false,
+      "award": ""
+    },
+    {
+      "id": "kim2026interface",
+      "title": "From Interface to Inference: Eliciting Any-Order Inference from Any-Order Models",
+      "author": "Kim*, Seunggeun and Kim*, Jaeyeon and Lee*, Taekyun and Chen*, Yuyuan and Du, Yilun and Kakade, Sham and Chen, Sitan",
+      "journal": "International Conference on Learning Representations (ICLR)",
+      "year": 2027,
+      "selected": true,
+      "preview": "assets/papers/genuine_any_order.gif",
+      "paper": "https://arxiv.org/abs/2607.26504",
+      "code": "https://github.com/SeunggeunKimkr/genuine-any-order",
+      "authors": [
+        "Seunggeun Kim*",
+        "Jaeyeon Kim*",
+        "Taekyun Lee*",
+        "Yuyuan Chen*",
+        "Yilun Du",
+        "Sham Kakade",
+        "Sitan Chen"
+      ],
+      "topic": "Discrete diffusion",
+      "award": "",
+      "venueShort": "ICLR"
+    },
+    {
+      "id": "lee2026selfconsistency",
+      "title": "Rethinking Self-Consistency in Protein Generative Models",
+      "authors": [
+        "Minji Lee*",
+        "Jaeyeon Kim*",
+        "Yeqing Lin",
+        "Mohammed AlQuraishi"
+      ],
+      "author": "Minji Lee* and Jaeyeon Kim* and Yeqing Lin and Mohammed AlQuraishi",
+      "paper": "https://openreview.net/forum?id=LStDlmBX70",
+      "topic": "Generative modeling",
+      "journal": "International Conference on Learning Representations (ICLR)",
+      "venueShort": "ICLR",
+      "year": 2027,
       "selected": false,
       "award": ""
     },
@@ -90,57 +131,16 @@ window.SITE_DATA = {
       "venueShort": "COLM Workshop"
     },
     {
-      "id": "kim2026interface",
-      "title": "From Interface to Inference: Eliciting Any-Order Inference from Any-Order Models",
-      "author": "Kim*, Seunggeun and Kim*, Jaeyeon and Lee*, Taekyun and Chen*, Yuyuan and Du, Yilun and Kakade, Sham and Chen, Sitan",
-      "journal": "preprint",
-      "year": 2026,
-      "selected": true,
-      "preview": "assets/papers/genuine_any_order.gif",
-      "paper": "https://arxiv.org/abs/2607.26504",
-      "code": "https://github.com/SeunggeunKimkr/genuine-any-order",
-      "authors": [
-        "Seunggeun Kim*",
-        "Jaeyeon Kim*",
-        "Taekyun Lee*",
-        "Yuyuan Chen*",
-        "Yilun Du",
-        "Sham Kakade",
-        "Sitan Chen"
-      ],
-      "topic": "Discrete diffusion",
-      "award": "",
-      "venueShort": "Preprint"
-    },
-    {
-      "id": "lee2026selfconsistency",
-      "title": "Rethinking Self-Consistency in Protein Generative Models",
-      "authors": [
-        "Minji Lee*",
-        "Jaeyeon Kim*",
-        "Yeqing Lin",
-        "Mohammed AlQuraishi"
-      ],
-      "author": "Minji Lee* and Jaeyeon Kim* and Yeqing Lin and Mohammed AlQuraishi",
-      "paper": "https://openreview.net/pdf/58ab04c0f94a2d3e4458f25e4810993bc5fc187d.pdf",
-      "topic": "Generative modeling",
-      "journal": "The 2026 Workshop on Generative and Agentic AI for Biology (ICML 2026)",
-      "venueShort": "ICML Workshop on Generative and Agentic AI for Biology",
-      "year": 2026,
-      "selected": false,
-      "award": ""
-    },
-    {
       "id": "chen2026discrete",
       "title": "Discrete Tilt Matching",
-      "author": "Chen, Yuyuan and Wang, Shiyi and Potaptchik, Peter and Kim, Jaeyeon and Albergo, Michael S",
+      "author": "Chen*, Yuyuan and Wang*, Shiyi and Potaptchik, Peter and Kim, Jaeyeon and Albergo, Michael S",
       "journal": "International Conference on Machine Learning (ICML)",
       "year": 2026,
       "paper": "https://arxiv.org/abs/2604.18739",
       "selected": false,
       "authors": [
-        "Yuyuan Chen",
-        "Shiyi Wang",
+        "Yuyuan Chen*",
+        "Shiyi Wang*",
         "Peter Potaptchik",
         "Jaeyeon Kim",
         "Michael S Albergo"
@@ -378,6 +378,10 @@ window.SITE_DATA = {
   ],
   "news": [
     {
+      "date": "2026-12-17",
+      "html": "<p><a href=\"#/research?q=ICLR%202027\">Five papers</a> were accepted to ICLR 2027!</p>"
+    },
+    {
       "date": "2026-10-14",
       "html": "<p>Our paper <a href=\"https://arxiv.org/abs/2610.20331\">Are We Overthinking One-Step Generation?</a> is on arXiv! Read the <a href=\"#/blog/are-we-overthinking-one-step-generation\">blog post</a> and explore the <a href=\"https://github.com/JaeyeonKim01/priming\">code</a>.</p>"
     },
@@ -590,7 +594,7 @@ window.SITE_DATA = {
       ]
     }
   ],
-  "collaborationHtml": "<p>I have been fortunate to work with many talented junior collaborators and mentees, and I have learned a great deal from them!</p>\n<h2>Current Collaborators</h2>\n<ul>\n<li><a href=\"https://yuyuanchen0.github.io/\">Yuyuan Chen</a></li>\n<li><a href=\"https://haewonc.github.io/\">Minji Lee</a></li>\n<li><a href=\"https://jihwankim8.github.io/\">Jiwhan Kim</a></li>\n<li>David Ko</li>\n<li>Kwonhee Moon</li>\n<li>Kenneth Pan</li>\n<li>Pranav Sitaraman</li>\n</ul>\n<h2>Past Collaborators</h2>\n<ul>\n<li><a href=\"https://parkwbin.github.io/\">Woobin Park</a>: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2610.20331\">Are We Overthinking One-Step Generation?</a> · <a href=\"#/blog/are-we-overthinking-one-step-generation\">Blog</a> · <a href=\"https://github.com/JaeyeonKim01/priming\">Code</a></span></li>\n<li>Yunghee Lee: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2610.05518\">What Does Fréchet Distance Measure? A Directional Decomposition</a></span></li>\n<li><a href=\"https://kiwhan.dev/\">Kiwhan Song</a>: 2025.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2510.01378\">Selective Underfitting in Diffusion Models</a></span></li>\n<li><a href=\"https://junsukim.notion.site/\">Junsu Kim</a>: 2025.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2502.09376\">LoRA Training Provably Converges to a Low-Rank Global Minimum or It Fails Loudly (But it Probably Won&#x27;t Fail)</a></span></li>\n<li><a href=\"https://brianlck.github.io/\">Lee Cheuk-Kit</a>: 2025.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2509.01025\">Any-Order Flexible Length Masked Diffusion</a></span></li>\n<li><a href=\"https://seunggeunkimkr.github.io/\">Seunggeun Kim</a> and <a href=\"https://taekyunl.github.io/\">Taekyun Lee</a>: 2025–2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2607.26504\">From Interface to Inference: Eliciting Any-Order Inference from Any-Order Models</a><br><a href=\"https://arxiv.org/abs/2510.01384\">Fine-Tuning Masked Diffusion for Provable Self-Correction</a></span></li>\n<li><a href=\"https://j-geuter.github.io/\">Jonathan Geuter</a>: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2602.10314\">Stop Training for the Worst: Progressive Unmasking Accelerates Masked Diffusion Training</a></span></li>\n<li>Woosang Jeon: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2609.38806\">Blackboard Intelligence Can Surpass Autoregressive on Globally Constrained Problems</a></span></li>\n<li>Gavin Ye: 2026.</li>\n</ul>\n<p>These collaborations have taken the form of either close research partnerships or mentoring relationships. In all cases, I aim to stay deeply involved in each project, at a co-first-author level of contribution!</p>\n<p>Due to limited capacity, I do not have dedicated mentoring spots available for the Fall 2026 semester, but I expect to have one or two openings beginning in Spring 2027. If you are interested in generative modeling for scientific domains or in developing a deep understanding of generative modeling, please feel free to email me at <a href=\"mailto:jaeyeon_kim@g.harvard.edu\">jaeyeon_kim@g.harvard.edu</a>.</p>",
+  "collaborationHtml": "<p>I have been fortunate to work with many talented junior collaborators and mentees, and I have learned a great deal from them!</p>\n<h2>Current Collaborators</h2>\n<ul>\n<li><a href=\"https://haewonc.github.io/\">Minji Lee</a></li>\n<li><a href=\"https://jihwankim8.github.io/\">Jiwhan Kim</a></li>\n<li>David Ko</li>\n<li>Kwonhee Moon and Kenneth Pan</li>\n<li>Pranav Sitaraman</li>\n</ul>\n<h2>Past Collaborators</h2>\n<ul>\n<li><a href=\"https://yuyuanchen0.github.io/\">Yuyuan Chen</a>: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2604.18739\">Discrete Tilt Matching</a><br><a href=\"https://arxiv.org/abs/2607.26504\">From Interface to Inference: Eliciting Any-Order Inference from Any-Order Models</a></span></li>\n<li><a href=\"https://parkwbin.github.io/\">Woobin Park</a>: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2610.20331\">Are We Overthinking One-Step Generation?</a> · <a href=\"#/blog/are-we-overthinking-one-step-generation\">Blog</a> · <a href=\"https://github.com/JaeyeonKim01/priming\">Code</a></span></li>\n<li>Yunghee Lee: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2610.05518\">What Does Fréchet Distance Measure? A Directional Decomposition</a></span></li>\n<li><a href=\"https://kiwhan.dev/\">Kiwhan Song</a>: 2025.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2510.01378\">Selective Underfitting in Diffusion Models</a></span></li>\n<li><a href=\"https://junsukim.notion.site/\">Junsu Kim</a>: 2025.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2502.09376\">LoRA Training Provably Converges to a Low-Rank Global Minimum or It Fails Loudly (But it Probably Won&#x27;t Fail)</a></span></li>\n<li><a href=\"https://brianlck.github.io/\">Lee Cheuk-Kit</a>: 2025.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2509.01025\">Any-Order Flexible Length Masked Diffusion</a></span></li>\n<li><a href=\"https://seunggeunkimkr.github.io/\">Seunggeun Kim</a> and <a href=\"https://taekyunl.github.io/\">Taekyun Lee</a>: 2025–2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2607.26504\">From Interface to Inference: Eliciting Any-Order Inference from Any-Order Models</a><br><a href=\"https://arxiv.org/abs/2510.01384\">Fine-Tuning Masked Diffusion for Provable Self-Correction</a></span></li>\n<li><a href=\"https://j-geuter.github.io/\">Jonathan Geuter</a>: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2602.10314\">Stop Training for the Worst: Progressive Unmasking Accelerates Masked Diffusion Training</a></span></li>\n<li>Woosang Jeon: 2026.<span class=\"collaborator-papers\"><a href=\"https://arxiv.org/abs/2609.38806\">Blackboard Intelligence Can Surpass Autoregressive on Globally Constrained Problems</a></span></li>\n<li>Gavin Ye: 2026.</li>\n</ul>\n<p>These collaborations have taken the form of either close research partnerships or mentoring relationships. In all cases, I aim to stay deeply involved in each project, at a co-first-author level of contribution!</p>\n<p>Due to limited capacity, I won’t be able to take on new mentees for the foreseeable future.</p>",
   "socials": {
     "email": "jaeyeon_kim@g.harvard.edu",
     "linkedin_username": "jaeyeon-kim-75317b281",
